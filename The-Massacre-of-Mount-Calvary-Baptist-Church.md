@@ -191,9 +191,9 @@ The Creator says, “Much like _’Able Danger’_ was the blueprint for 9/11.  
 Jacobsen. 
 
 ## Confirmation by the CIA
-
 The CIA inadvertently confirmed the murder of Rev. Dr. Felix G. Williams, III on two occasions. 
 
+### Rev. Dr. Felix G. Williams, III Ecclesiastical Clergy Ring
 The first confirmation came when a CIA Officer placed the ecclesiastical clergy ring of the Rev. Dr. Felix G. Williams, III beside him in a display of pride and winning at keeping him silenced. 
 
 Micah put the ring in a safe place and the CIA has tried repeatedly to take it back. 
