@@ -1,9 +1,4 @@
-# Notice
-All mission23 content has been moved to theServants organization on github. See [theServants](https://github.com/theServants).
-
-Access to this wiki has been compromised by the CIA and US federal government. Please remember to Pray To Verify all content you see on either. 
-***
-The Creator is going to “ring the bell” very soon. The exact time is not going to be announced.  Scientists have often said that a very strong earthquake will ring Earth like a bell.  These earthquakes are intended to _shine a light_ on a horrible, unnecessary tragedy that culminated with a [massacre of a church's congregation](https://github.com/mission23/mission23/wiki/The-Massacre-at-Mount-Calvary-Baptist-Church) during the height of their worship hour.  
+The Creator is going to “ring the bell” very soon. The exact time is not going to be announced.  Scientists have often said that a very strong earthquake will ring Earth like a bell.  These earthquakes are intended to _shine a light_ on a horrible, unnecessary massacre and tragedy that culminated with [[the massacre of a congregation at the height of their worship hour, at the lifelong church of one of the Creator's servants|The Massacre of Mount Calvary Baptist Church]] in April.
 
 Regardless of how much work folks have done to get the story out and reported for your safety, the federal government and federal law enforcement agencies are still putting pressure on the Commonwealth of Kentucky's attorney and law enforcement to turn a blind eye and IGNORE the actions of the CIA. The CIA continues to kill in the very place that people go to and expect to be the safest and closest to God, who is none other than, the Creator (my pissed off boss). 
 
