@@ -2,7 +2,7 @@
 Preempted by the Creator to so He may address [[the Massacre of Mount Calvary Baptist Church|The Massacre of Mount Calvary Baptist Church]], and subsequent [[The Bluegrass Genocide|The Bluegrass Genocide]] that is ongoing.
 ***
 # Objectives
-* Address Bodily Threats to Life
+* address bodily threats to life
      - eliminate disease by restoring the human immune system to the Creator's design
           - via a single-dose dietary supplement that will correct human male dna
           - all humans must take.  future generations will not have to
@@ -19,4 +19,4 @@ Preempted by the Creator to so He may address [[the Massacre of Mount Calvary Ba
      - significantly reduce cardiovascular issues
           - via single-dose dietary supplement which will update human female dna for today's lifestyles
           - the Creator's mandated price: $5 USD (or equivalent) or FREE (for those unable to afford it)
-
+* other objectives as assigned
