@@ -1,7 +1,22 @@
-# Notice
-All mission23 content has been moved to theServants organization on github. See [theServants](https://github.com/theServants).
-
-Access to this wiki has been compromised by the CIA and US federal government. Please remember to Pray To Verify all content you see on either. 
-***
 # Current Status: DELAYED
 Preempted by the Creator to so He may address [[the Massacre of Mount Calvary Baptist Church|The Massacre of Mount Calvary Baptist Church]], and subsequent [[The Bluegrass Genocide|The Bluegrass Genocide]] that is ongoing.
+***
+# Objectives
+* Address Bodily Threats to Life
+     - eliminate disease by restoring the human immune system to the Creator's design
+          - via a single-dose dietary supplement that will correct human male dna
+          - all humans must take.  future generations will not have to
+          - the Creator's formulation, zero-side effects guaranteed
+          - eliminates any current disease and prevents all future infections.
+          - the Creator's mandated price:  USD (or equivalent) or FREE (for those unable to afford it)
+     - eradicate cancers in and on the human body.
+          - via a single-dose dietary supplement which will update human female dna for today's lifestyles
+          - all cancers are naturally occurring (bad copies during cellular mitosis)
+          - the body's design will handle 99.99999% of cancers that occur in everyone
+          - stressors and "the sped up lifestyle" have introduced the cancers we know
+          - the Creator calls cancers we see today a "brand new" problem--lifestyle caused period
+          - the Creator's mandated price: $5 USD (or equivalent) or FREE (for those unable to afford it)
+     - significantly reduce cardiovascular issues
+          - via single-dose dietary supplement which will update human female dna for today's lifestyles
+          - the Creator's mandated price: $5 USD (or equivalent) or FREE (for those unable to afford it)
+
