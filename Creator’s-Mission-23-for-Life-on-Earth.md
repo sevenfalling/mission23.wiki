@@ -1,5 +1,5 @@
 # Current Status: DELAYED
-Preempted by the Creator to so He may address [[the Massacre of Mount Calvary Baptist Church|The Massacre of Mount Calvary Baptist Church]], and subsequent [[The AIDS-cure Genocide|]] that is ongoing.
+Preempted by the Creator to so He may address [[the Massacre of Mount Calvary Baptist Church|The Massacre of Mount Calvary Baptist Church]] and subsequent the [The AIDS-cure Genocide](https://github.com/sevenfalling/tag) that is a part of.
 ***
 # Objectives
 * address bodily threats to life
